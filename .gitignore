@@ -1,0 +1,9 @@
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+
+# NUNCA envie a chave do Firebase para o GitHub
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
